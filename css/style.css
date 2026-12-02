@@ -1,0 +1,361 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Jost", sans-serif;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  width: 1316px;
+  margin: 0 auto;
+}
+/* ============= NavBar Secction Start Here ============== */
+#navBar {
+  padding: 30px 0;
+}
+.nav_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu ul {
+  display: flex;
+  gap: 32px;
+}
+.menu ul li a {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #101010;
+}
+.nav_btn a {
+  padding: 15px 23px;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #ffffff;
+  background: #ff6b00;
+  border-radius: 6px;
+}
+/* ============= NavBar Secction End Here ============== */
+/* ============= Hero Secction Start Here ============== */
+#hero {
+  background: #fff6ea;
+}
+.hero_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+.hero_content span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.hero_content h1 {
+  font-size: 70px;
+  line-height: 95px;
+  font-weight: 700;
+  color: #101010;
+  padding: 10px 0;
+}
+.hero_content p {
+  font-size: 18px;
+  line-height: 30.6px;
+  font-weight: 400;
+  color: #606060;
+  width: 649px;
+  margin-top: 46px;
+  margin-bottom: 50px;
+}
+.hero_content a {
+  padding: 15px 23px;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #ffffff;
+  background: #ff6b00;
+  border-radius: 6px;
+}
+
+/* ============= Hero Secction End Here ============== */
+/* ============= About Secction Start Here ============== */
+#about {
+  padding: 137px 0;
+}
+.about_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 112px;
+}
+.about_content span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.about_content h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57.2px;
+  color: #101010;
+}
+.about_content p {
+  font-size: 18px;
+  line-height: 30.6px;
+  font-weight: 400;
+  color: #606060;
+  width: 649px;
+  margin-top: 46px;
+}
+.about_task {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 0;
+}
+.aProject {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.aProject_text span {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 150%;
+  color: #ff6b00;
+}
+.aProject_text p {
+  font-size: 21px;
+  line-height: 20px;
+  font-weight: 500 !important;
+  color: #101010;
+}
+.about_list {
+  margin-bottom: 50px;
+}
+.about_list ul li {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  padding: 10px 0;
+}
+.about_list ul li i {
+  color: #ff6b00;
+}
+.about_content a {
+  padding: 15px 23px;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #ffffff;
+  background: #ff6b00;
+  border-radius: 6px;
+}
+
+/* ============= About Secction End Here ============== */
+/* ============= Service Secction Start Here ============== */
+#service {
+  padding-bottom: 130px;
+}
+.service_header {
+  padding-bottom: 50px;
+  text-align: center;
+}
+.service_header span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.service_header h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57.2px;
+  color: #101010;
+  text-transform: uppercase;
+}
+
+.service_cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin-top: 24px;
+}
+.service_card {
+  text-align: center;
+  width: 312px;
+  padding: 50px 0;
+  border: 1px solid rgba(255, 106, 0, 0.169);
+  border-radius: 6px;
+  transition: all linear 0.3s;
+}
+.service_card:hover {
+  background-color: #fff5ef;
+}
+.service_card h3 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  color: #101010;
+  padding: 10px 0;
+}
+
+.service_card p {
+  width: 252px;
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #606060;
+  margin: 0 auto;
+}
+/* ============= Service Secction End Here ============== */
+/* ============= Exprience Secction Start Here ============== */
+#exprience {
+  background: #fff5ef;
+  padding: 68px 0;
+}
+.exprience_header {
+  text-align: center;
+}
+.exprience_header span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.exprience_header h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57.2px;
+  color: #101010;
+  text-transform: uppercase;
+}
+.ex_details {
+  margin-top: 40px;
+}
+.ex_details h3 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  color: #1e1e1e;
+}
+.exDetails_cards {
+  margin: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.exDetails_card {
+  width: 424px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 6px;
+}
+.exDetails_card h4 {
+  font-size: 21px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #000000;
+  padding: 10px 0;
+}
+.exDetails_card span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #606060;
+  margin: 10px 0;
+}
+.exDetails_card p {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #606060;
+  margin-top: 10px;
+}
+
+/* ============= Exprience Secction End Here ============== */
+/* ============= Protfolio Secction Start Here ============== */
+#protfolio {
+  padding: 130px 0;
+}
+.protfolio_header {
+  text-align: center;
+}
+.protfolio_header span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.protfolio_header h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57.2px;
+  color: #101010;
+  text-transform: uppercase;
+}
+.protfolio_works {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  margin-top: 50px;
+}
+.protfolio_work {
+  width: 420px;
+}
+.protfolio_work img {
+  width: 100%;
+}
+
+/* ============= Protfolio Secction End Here ============== */
+/* ============= Clint Secction Start Here ============== */
+#clint{
+    padding-bottom: 130px;
+}
+.clint_header {
+  text-align: center;
+}
+.clint_header span {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #101010;
+}
+.clint_header h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57.2px;
+  color: #101010;
+  text-transform: uppercase;
+}
+.clint_cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.clint_card{
+    padding: 40px 0;
+}
+.card_header{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 0;
+}
+/* ============= Clint Secction End Here ============== */
