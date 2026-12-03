@@ -15,7 +15,11 @@ a {
   width: 1316px;
   margin: 0 auto;
 }
+<<<<<<< HEAD
 /* ============= NavBar Section Start Here ============== */
+=======
+/* ============= NavBar Secction Start Here ============== */
+>>>>>>> origin/main
 #navBar {
   padding: 30px 0;
 }
@@ -43,8 +47,13 @@ a {
   background: #ff6b00;
   border-radius: 6px;
 }
+<<<<<<< HEAD
 /* ============= NavBar Section End Here ============== */
 /* ============= Hero Section Start Here ============== */
+=======
+/* ============= NavBar Secction End Here ============== */
+/* ============= Hero Secction Start Here ============== */
+>>>>>>> origin/main
 #hero {
   background: #fff6ea;
 }
@@ -86,8 +95,13 @@ a {
   border-radius: 6px;
 }
 
+<<<<<<< HEAD
 /* ============= Hero Section End Here ============== */
 /* ============= About Section Start Here ============== */
+=======
+/* ============= Hero Secction End Here ============== */
+/* ============= About Secction Start Here ============== */
+>>>>>>> origin/main
 #about {
   padding: 137px 0;
 }
@@ -162,8 +176,13 @@ a {
   border-radius: 6px;
 }
 
+<<<<<<< HEAD
 /* ============= About Section End Here ============== */
 /* ============= Service Section Start Here ============== */
+=======
+/* ============= About Secction End Here ============== */
+/* ============= Service Secction Start Here ============== */
+>>>>>>> origin/main
 #service {
   padding-bottom: 130px;
 }
@@ -220,8 +239,13 @@ a {
   color: #606060;
   margin: 0 auto;
 }
+<<<<<<< HEAD
 /* ============= Service Section End Here ============== */
 /* ============= Exprience Section Start Here ============== */
+=======
+/* ============= Service Secction End Here ============== */
+/* ============= Exprience Secction Start Here ============== */
+>>>>>>> origin/main
 #exprience {
   background: #fff5ef;
   padding: 68px 0;
@@ -286,8 +310,13 @@ a {
   margin-top: 10px;
 }
 
+<<<<<<< HEAD
 /* ============= Exprience Section End Here ============== */
 /* ============= Protfolio Section Start Here ============== */
+=======
+/* ============= Exprience Secction End Here ============== */
+/* ============= Protfolio Secction Start Here ============== */
+>>>>>>> origin/main
 #protfolio {
   padding: 130px 0;
 }
@@ -322,8 +351,13 @@ a {
   width: 100%;
 }
 
+<<<<<<< HEAD
 /* ============= Protfolio Section End Here ============== */
 /* ============= Clint Section Start Here ============== */
+=======
+/* ============= Protfolio Secction End Here ============== */
+/* ============= Clint Secction Start Here ============== */
+>>>>>>> origin/main
 #clint{
     padding-bottom: 130px;
 }
@@ -348,6 +382,7 @@ a {
     justify-content: space-between;
     align-items: center;
     gap: 24px;
+<<<<<<< HEAD
     margin-top: 42px;
 }
 .clint_card{
@@ -360,11 +395,17 @@ a {
   box-shadow: 1px 1px 10px 2px rgba(245, 177, 177, 0.103);
   background: #fad8c1;
 
+=======
+}
+.clint_card{
+    padding: 40px 0;
+>>>>>>> origin/main
 }
 .card_header{
     display: flex;
     align-items: center;
     gap: 24px;
+<<<<<<< HEAD
     padding: 20px 0;
 
 }
@@ -457,3 +498,8 @@ a {
 /* ============= Blog Section End Here ============== */
 /* ============= Contact Section Start Here ============== */
 /* ============= Contact Section End Here ============== */
+=======
+    padding: 10px 0;
+}
+/* ============= Clint Secction End Here ============== */
+>>>>>>> origin/main
