@@ -37,6 +37,23 @@ a {
   font-weight: 400;
   line-height: 28px;
   color: #101010;
+  position: relative;
+}
+.menu ul li a::after {
+  content: "";
+  height: 4px;
+  border-radius: 6px;
+  width: 0%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -5px;
+  background-color: #ff6b00;
+  transition: all linear 0.3s;
+
+}
+.menu ul li a:hover::after{
+  width: 70%;
 }
 .nav_btn a {
   padding: 15px 23px;
@@ -558,11 +575,10 @@ a {
   color: #101010;
 }
 /* ============= Contact Section End Here ============== */
-footer{
- background: #101010;
+footer {
+  background: #101010;
 }
 #f_head {
- 
   padding-top: 130px;
   padding-bottom: 112px;
 }
@@ -591,46 +607,60 @@ footer{
   color: #ffffff;
   margin-bottom: 57px;
 }
-.f-align ul li{
+.f-align ul li {
   padding-bottom: 12px;
-
 }
-.f-align a{
+.f-align a {
   width: 300px;
   font-size: 16px;
   line-height: 27.2px;
   font-weight: 400;
-  color: #FFFFFF;
+  color: #ffffff;
+  position: relative;
 }
-.f_icons{
+.f-align ul li a::after {
+  content: "";
+  height: 4px;
+  border-radius: 6px;
+  width: 0%;
+  position: absolute;
+  left: 0%;
+  bottom: -5px;
+  background-color: #ff6b00;
+  transition: all linear 0.3s;
+}
+.f-align ul li a:hover::after{
+  width: 100%;
+}
+
+.f_icons {
   display: flex;
   gap: 20px;
   padding-bottom: 35px;
 }
-.f_icons i{
+.f_icons i {
   background-color: #ff6b00;
   padding: 10.14px 15.14px 9.41px 15.21px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #FFFFFF;
+  color: #ffffff;
   border-radius: 10px;
 }
-.f_d ul li{
+.f_d ul li {
   display: flex;
   align-items: start;
 }
-#f_bottom{
+#f_bottom {
   border-top: 1px solid #6f6b80;
-
 }
-.f-bottom{
+.f-bottom {
   padding: 35px 0;
   color: #fff5ef;
   display: flex;
   justify-content: space-between;
 }
-.f-bottom ul{
+.f-bottom ul {
   display: flex;
   gap: 24px;
 }
