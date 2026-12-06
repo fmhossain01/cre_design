@@ -558,8 +558,11 @@ a {
   color: #101010;
 }
 /* ============= Contact Section End Here ============== */
-footer {
-  background: #101010;
+footer{
+ background: #101010;
+}
+#f_head {
+ 
   padding-top: 130px;
   padding-bottom: 112px;
 }
@@ -617,4 +620,17 @@ footer {
   display: flex;
   align-items: start;
 }
+#f_bottom{
+  border-top: 1px solid #6f6b80;
 
+}
+.f-bottom{
+  padding: 35px 0;
+  color: #fff5ef;
+  display: flex;
+  justify-content: space-between;
+}
+.f-bottom ul{
+  display: flex;
+  gap: 24px;
+}
