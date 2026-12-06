@@ -516,7 +516,6 @@ a {
   padding: 20px;
   border: 1px solid rgba(255, 106, 0, 0.295);
   border-radius: 6px;
-
 }
 .contact_from button {
   padding: 15px 23px;
@@ -553,13 +552,69 @@ a {
   padding: 10px 0;
 }
 .contact_info_text p {
- font-size: 16px;
+  font-size: 16px;
   line-height: 28px;
   font-weight: 400;
   color: #101010;
 }
 /* ============= Contact Section End Here ============== */
-.f_wrapper{
+footer {
+  background: #101010;
+  padding-top: 130px;
+  padding-bottom: 112px;
+}
+.f_wrapper {
   display: flex;
   justify-content: space-between;
 }
+.f-align p {
+  width: 300px;
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #ffffff;
+  padding: 30px 0;
+}
+.f-align h4 {
+  font-size: 24px;
+  line-height: 31.2px;
+  color: #ffffff;
+  font-weight: 500;
+}
+.f-align h3 {
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #ffffff;
+  margin-bottom: 57px;
+}
+.f-align ul li{
+  padding-bottom: 12px;
+
+}
+.f-align a{
+  width: 300px;
+  font-size: 16px;
+  line-height: 27.2px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.f_icons{
+  display: flex;
+  gap: 20px;
+  padding-bottom: 35px;
+}
+.f_icons i{
+  background-color: #ff6b00;
+  padding: 10.14px 15.14px 9.41px 15.21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  border-radius: 10px;
+}
+.f_d ul li{
+  display: flex;
+  align-items: start;
+}
+
